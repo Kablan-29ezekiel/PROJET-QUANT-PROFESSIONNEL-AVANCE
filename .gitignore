@@ -1,0 +1,15 @@
+# Python 
+.venv/ 
+venv/ 
+__pycache__/ 
+*.pyc 
+.ipynb_checkpoints/ 
+.env 
+*.key 
+secrets/ 
+api_keys/ 
+data/ 
+*.csv 
+*.parquet 
+.DS_Store 
+Thumbs.db 
