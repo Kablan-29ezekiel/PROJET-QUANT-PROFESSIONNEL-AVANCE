@@ -7,3 +7,4 @@ Portfolio de travaux avances en finance quantitative :
 - Trading algorithmique et IA 
  
 *En cours de construction - inspire des standards de Roman Paolucci.* 
+ 
